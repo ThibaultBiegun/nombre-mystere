@@ -24,4 +24,4 @@ C'est un petit je où l'ordinateur choisit un nombre et l'utilisateur doit le tr
 
 ## Utilisation
 
-Lancer le jeu avec : python main.py
+Lancer le jeu avec : python src/main.py
